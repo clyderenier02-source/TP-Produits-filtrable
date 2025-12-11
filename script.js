@@ -5,7 +5,6 @@ const produits = [
     { nom: "Casque Bluetooth", categorie: "Électronique", prix: 89, image: "https://placehold.co/200x150?text=Casque" },
     { nom: "Sweat à capuche", categorie: "Vêtements", prix: 40, image: "https://placehold.co/200x150?text=Sweat" },
     { nom: "Essai Historique", categorie: "Livres", prix: 19, image: "https://placehold.co/200x150?text=Essai" },
-    { nom: "PlayStation", categorie: "Livres", prix: 19, image: "https://placehold.co/200x150?text=Essai" }
 ];
 
 const container = document.querySelector(".container");
